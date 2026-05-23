@@ -4,5 +4,6 @@ Voice in a Shell - is a tiny Linux voice-to-bash companion for running spoken sh
 
 `vish` is a tiny Linux voice-to-bash companion.
 
-Speak a command, let `vish` normalize it, check it, and send it to a persistent shell session.
-Built for those hands-busy sysadmin moments when typing is inconvenient but bash is still needed.
+Speak a command, let `vish` normalize it, check it (all done locally), and send it to a persistent shell session - this is for when your hands are busy or can't type.
+
+I am building this mostly for myself, but I hope it can be useful to others as well.
