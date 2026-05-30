@@ -1,0 +1,2 @@
+moonshine-voice>=0.0.59
+bashlex>=0.18

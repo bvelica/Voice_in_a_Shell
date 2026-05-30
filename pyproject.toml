@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voiceshell"
+version = "0.1.0"
+description = "A tiny Linux voice-to-bash companion."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "bashlex>=0.18",
+  "moonshine-voice>=0.0.59",
+]
+
+[project.scripts]
+voiceshell = "voiceshell.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["voiceshell*"]
